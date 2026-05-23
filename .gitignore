@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# Dataset and generated model files
+dataset/
+emotion_model.pkl
+label_encoder.pkl
